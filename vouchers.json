@@ -1,6 +1,6 @@
 {
   "caiDat": {
-    "capNhatLuc": "23:12 ngày 28/11/2026",
+    "capNhatLuc": "08:20 ngày 29/11/2026",
     "affiliateId": "17325560313",
     "linkMacDinh": "https://shopee.vn/",
     "linkNutCoDinh": "https://shopee.vn/",
@@ -9,21 +9,21 @@
   },
   "danhSachMa": [
     {
-      "id": "toan-san-vip-25-200k-28-11",
+      "id": "toan-san-vip-25-200k-29-11",
       "nguon": "claude",
       "loai": "toan-san",
       "tieuDe": "Giảm 25%",
       "dieuKien": "Tối đa 200K, đơn từ 0Đ",
       "donToiThieu": 0,
-      "khungGio": "Khung 0h",
+      "khungGio": "Nhiều khung giờ",
       "ghiChu": "ShopeeVIP, số lượt có hạn",
       "ma": "",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "toan-san-24-4tr5-28-11",
+      "id": "toan-san-24-4tr5-29-11",
       "nguon": "claude",
       "loai": "toan-san",
       "tieuDe": "Giảm 24%",
@@ -33,11 +33,11 @@
       "ghiChu": "Có sẵn trong ví",
       "ma": "",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "toan-san-23-4tr5-28-11",
+      "id": "toan-san-23-4tr5-29-11",
       "nguon": "claude",
       "loai": "toan-san",
       "tieuDe": "Giảm 23%",
@@ -47,11 +47,25 @@
       "ghiChu": "Có sẵn trong ví",
       "ma": "",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "ma-affnbuocc-40k-28-11",
+      "id": "youtube-50-100k-29-11",
+      "nguon": "claude",
+      "loai": "toan-san",
+      "tieuDe": "Giảm 50%",
+      "dieuKien": "Tối đa 100K, đơn từ 50K",
+      "donToiThieu": 50000,
+      "khungGio": "Khung 0h",
+      "ghiChu": "Mã kênh YouTube, số lượt có hạn",
+      "ma": "",
+      "link": "",
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
+    },
+    {
+      "id": "ma-affnbuocc-40k-29-11",
       "nguon": "claude",
       "loai": "toan-san",
       "tieuDe": "Giảm 40K",
@@ -61,11 +75,11 @@
       "ghiChu": "Chỉ áp dụng một số sản phẩm",
       "ma": "AFFNBUOCC",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "ma-affnchan-45k-28-11",
+      "id": "ma-affnchan-45k-29-11",
       "nguon": "claude",
       "loai": "toan-san",
       "tieuDe": "Giảm 45K",
@@ -75,11 +89,11 @@
       "ghiChu": "Chỉ áp dụng một số sản phẩm",
       "ma": "AFFNCHAN",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "ma-affndzan-89k-28-11",
+      "id": "ma-affndzan-89k-29-11",
       "nguon": "claude",
       "loai": "toan-san",
       "tieuDe": "Giảm 89K",
@@ -89,11 +103,11 @@
       "ghiChu": "Chỉ áp dụng một số sản phẩm",
       "ma": "AFFNDZAN",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "bach-hoa-30-100k-28-11",
+      "id": "bach-hoa-30-100k-29-11",
       "nguon": "claude",
       "loai": "nganh-hang",
       "tieuDe": "Bách Hóa -30%",
@@ -103,11 +117,11 @@
       "ghiChu": "Ngành Bách Hóa",
       "ma": "",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "bach-hoa-25-150k-28-11",
+      "id": "bach-hoa-25-150k-29-11",
       "nguon": "claude",
       "loai": "nganh-hang",
       "tieuDe": "Bách Hóa -25%",
@@ -117,11 +131,11 @@
       "ghiChu": "Ngành Bách Hóa",
       "ma": "",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "xtra-25-100k-28-11",
+      "id": "xtra-25-100k-29-11",
       "nguon": "claude",
       "loai": "nganh-hang",
       "tieuDe": "Xtra giảm 25%",
@@ -131,11 +145,11 @@
       "ghiChu": "Shop có Voucher Xtra",
       "ma": "",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "xtra-20-300k-28-11",
+      "id": "xtra-20-300k-29-11",
       "nguon": "claude",
       "loai": "nganh-hang",
       "tieuDe": "Xtra giảm 20%",
@@ -145,11 +159,11 @@
       "ghiChu": "Shop có Voucher Xtra",
       "ma": "",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "hang-viet-30-50k-28-11",
+      "id": "hang-viet-30-50k-29-11",
       "nguon": "claude",
       "loai": "nganh-hang",
       "tieuDe": "Hàng Việt -30%",
@@ -159,11 +173,11 @@
       "ghiChu": "Ngành Hàng Việt",
       "ma": "",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     },
     {
-      "id": "hang-viet-25-100k-28-11",
+      "id": "hang-viet-25-100k-29-11",
       "nguon": "claude",
       "loai": "nganh-hang",
       "tieuDe": "Hàng Việt -25%",
@@ -173,8 +187,8 @@
       "ghiChu": "Ngành Hàng Việt",
       "ma": "",
       "link": "",
-      "batDau": "2026-11-28T00:00:00+07:00",
-      "ketThuc": "2026-11-28T23:59:00+07:00"
+      "batDau": "2026-11-29T00:00:00+07:00",
+      "ketThuc": "2026-11-29T23:59:00+07:00"
     }
   ]
 }
