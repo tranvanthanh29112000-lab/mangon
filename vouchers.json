@@ -1,6 +1,6 @@
 {
   "caiDat": {
-    "capNhatLuc": "17:11 ngày 01/12/2026",
+    "capNhatLuc": "23:18 ngày 01/12/2026",
     "affiliateId": "17325560313",
     "linkMacDinh": "https://shopee.vn/",
     "linkNutCoDinh": "https://shopee.vn/",
@@ -8,6 +8,34 @@
     "baoMaLoi": ""
   },
   "danhSachMa": [
+    {
+      "id": "ma-saledauthang-30-300k-01-12",
+      "nguon": "claude",
+      "loai": "toan-san",
+      "tieuDe": "Giảm 30%",
+      "dieuKien": "Tối đa 300K, đơn từ 0Đ",
+      "donToiThieu": 0,
+      "khungGio": "",
+      "ghiChu": "Áp gần toàn sàn, mã đầu tháng",
+      "ma": "SALEDAUTHANG",
+      "link": "",
+      "batDau": "2026-12-01T00:00:00+07:00",
+      "ketThuc": "2026-12-01T23:59:00+07:00"
+    },
+    {
+      "id": "vi-30-300k-01-12",
+      "nguon": "claude",
+      "loai": "toan-san",
+      "tieuDe": "Giảm 30%",
+      "dieuKien": "Tối đa 300K, đơn từ 300K",
+      "donToiThieu": 300000,
+      "khungGio": "",
+      "ghiChu": "Mã sẵn ví, x2 lượt, áp dụng theo danh sách",
+      "ma": "",
+      "link": "",
+      "batDau": "2026-12-01T00:00:00+07:00",
+      "ketThuc": "2026-12-01T23:59:00+07:00"
+    },
     {
       "id": "vip-25-200k-01-12",
       "nguon": "claude",
@@ -34,20 +62,6 @@
       "ma": "",
       "link": "https://shopee.vn/m/goi-ShopeeVIP",
       "batDau": "2026-12-01T09:00:00+07:00",
-      "ketThuc": "2026-12-01T23:59:00+07:00"
-    },
-    {
-      "id": "toan-san-18-50k-01-12",
-      "nguon": "claude",
-      "loai": "toan-san",
-      "tieuDe": "Giảm 18%",
-      "dieuKien": "Tối đa 50K, đơn từ 100K",
-      "donToiThieu": 100000,
-      "khungGio": "",
-      "ghiChu": "Hạn 01/12",
-      "ma": "",
-      "link": "",
-      "batDau": "2026-12-01T08:20:00+07:00",
       "ketThuc": "2026-12-01T23:59:00+07:00"
     },
     {
@@ -121,20 +135,6 @@
       "ketThuc": "2026-12-01T23:59:00+07:00"
     },
     {
-      "id": "hang-viet-30-50k-01-12",
-      "nguon": "claude",
-      "loai": "nganh-hang",
-      "tieuDe": "Hàng Việt -30%",
-      "dieuKien": "Tối đa 50K, đơn từ 100K",
-      "donToiThieu": 100000,
-      "khungGio": "Khung 9h, 12h, 15h, 18h",
-      "ghiChu": "Ngành Hàng Việt, mã thêm lượt",
-      "ma": "",
-      "link": "https://shopee.vn/m/shopeehangviet",
-      "batDau": "2026-12-01T09:00:00+07:00",
-      "ketThuc": "2026-12-01T23:59:00+07:00"
-    },
-    {
       "id": "kol-50-50k-01-12",
       "nguon": "claude",
       "loai": "toan-san",
@@ -149,59 +149,17 @@
       "ketThuc": "2026-12-01T23:59:00+07:00"
     },
     {
-      "id": "ma-affndzan-89k-01-12",
+      "id": "kol-fb-30-50k-01-12",
       "nguon": "claude",
       "loai": "toan-san",
-      "tieuDe": "Giảm 89K",
-      "dieuKien": "Đơn từ 319K",
-      "donToiThieu": 319000,
-      "khungGio": "",
-      "ghiChu": "Chỉ áp dụng một số sản phẩm",
-      "ma": "AFFNDZAN",
-      "link": "",
-      "batDau": "2026-12-01T08:20:00+07:00",
-      "ketThuc": "2026-12-01T23:59:00+07:00"
-    },
-    {
-      "id": "ma-affnhsb-50k-01-12",
-      "nguon": "claude",
-      "loai": "toan-san",
-      "tieuDe": "Giảm 50K",
-      "dieuKien": "Đơn từ 199K",
-      "donToiThieu": 199000,
-      "khungGio": "",
-      "ghiChu": "Chỉ áp dụng một số sản phẩm",
-      "ma": "AFFNHSB",
-      "link": "",
-      "batDau": "2026-12-01T08:20:00+07:00",
-      "ketThuc": "2026-12-01T23:59:00+07:00"
-    },
-    {
-      "id": "ma-affnsaain-50k-01-12",
-      "nguon": "claude",
-      "loai": "toan-san",
-      "tieuDe": "Giảm 50K",
-      "dieuKien": "Đơn từ 150K",
-      "donToiThieu": 150000,
-      "khungGio": "",
-      "ghiChu": "Chỉ áp dụng một số sản phẩm",
-      "ma": "AFFNSAAIN",
-      "link": "",
-      "batDau": "2026-12-01T08:20:00+07:00",
-      "ketThuc": "2026-12-01T23:59:00+07:00"
-    },
-    {
-      "id": "ma-affnmo2-50k-01-12",
-      "nguon": "claude",
-      "loai": "toan-san",
-      "tieuDe": "Giảm 50K",
-      "dieuKien": "Đơn từ 165K",
-      "donToiThieu": 165000,
-      "khungGio": "",
-      "ghiChu": "Chỉ áp dụng một số sản phẩm",
-      "ma": "AFFNMO2",
-      "link": "",
-      "batDau": "2026-12-01T08:20:00+07:00",
+      "tieuDe": "Giảm 30%",
+      "dieuKien": "Tối đa 50K, đơn từ 50K",
+      "donToiThieu": 50000,
+      "khungGio": "Khung 9h, 15h, 20h",
+      "ghiChu": "Mã KOL Facebook",
+      "ma": "",
+      "link": "https://shopee.vn/m/kol-affiliate",
+      "batDau": "2026-12-01T09:00:00+07:00",
       "ketThuc": "2026-12-01T23:59:00+07:00"
     }
   ]
